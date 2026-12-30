@@ -2,14 +2,17 @@
 body{background:#d9e3df;display:flex;justify-content:center;padding:10px}
 .wrap{width:100%;max-width:390px;margin-top: 8px;}
 .card{
-     border-radius:4px;
-     padding:10px 12px; /* pehle 20px tha, ab kam kiya */
-     box-shadow:0 5px 20px rgba(0,0,0,.08);
-     background-color: #ffffff;
+     max-width: 420px;
+  margin: 0 auto;
+  min-height: 85vh;
+  background: linear-gradient(to bottom, rgba(166, 191, 183, 339.85), rgba(255, 279, 391, .95) 17%, #fff);
+  border-radius: 2px;
+  padding: 6px 6px;
+  /* text-align: center; */
 }
 .head{text-align:center;font-weight:700;color:#303339;font-size:16px;margin-bottom:3px} /* 18px se 16px */
 .row{display:flex;justify-content:space-between;padding:2px 0;font-size:12px;margin-bottom: 4px;} /* 4px se 2px */
-.l{color:#312e2e}.r{color:#111;font-weight:500;text-align:right;max-width:60%;word-break:break-all}
+.l{color:#312e2e}.r{color:#111;font-weight:500;text-align:right;max-width:65%;word-break:break-all}
 .sec{font-weight:500;font-size:13px;margin:10px 0 4px} /* 17px se 10px */
 .total{display:flex;justify-content:space-between;padding:8px 0;font-weight:500;font-size:16px;border-top:1px solid #434141;margin-top:5px;} /* 12px se 8px */
 .foot{font-size:10px;color:#888;text-align:center;margin-top:3px;border-top:1px solid #382f2f;padding-top:6px}
@@ -20,14 +23,17 @@ body{background:#d9e3df;display:flex;justify-content:center;padding:10px}
 #easy{width: 40%;height: 22px;}
 #rTot{color: #434141;}
 .rTot{color: #3a3838;}
+#rDate{
+  margin:0;
+  padding:0;
+  max-width:65%;
+  font-size:11px;
+  white-space:nowrap;
+  word-break:normal;
+  flex-shrink:0;
+}
 .main{
-     width: 100%;
-     max-width: 410px;
-     min-height: auto; /* 757px hata diya */
-     height: auto;
-     background: linear-gradient(240deg, #438f48 30%, #83a984 70%);
-     display: flex;
-     flex-direction: column;
-     align-items: center;
-     padding: 5px;
+      min-height: 100vh;
+  background: linear-gradient(to bottom, #123C24 0%, #164028 18%, #A6B6AC 45%, #ffffff 75%);
+  padding: 28px 16px;
 }
